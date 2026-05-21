@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "example": {
+      "command": "python",
+      "args": [
+        "C:\\sciezka\\do\\repo\\mcp\\server.py"
+      ],
+      "env": {
+        "NOTES_DIR": "C:\\sciezka\\do\\repo\\mcp\\notes"
+      }
+    }
+  }
+}
